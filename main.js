@@ -2,7 +2,7 @@
    Número de WhatsApp Business de Nexo Agency, solo dígitos con código de país (ej. '50588887777').
    Si está vacío, los botones llevan al formulario y el formulario abre el correo. */
 const WHATSAPP_NUMBER = '';
-const EMAIL = 'hola@nexoagency.io';
+const EMAIL = 'info@nexoagencyusa.com';
 
 document.documentElement.classList.add('js');
 const $ = (s, c = document) => c.querySelector(s);
