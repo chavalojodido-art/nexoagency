@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /dental-home-nicaragua-cine/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
