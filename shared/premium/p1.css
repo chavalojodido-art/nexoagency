@@ -94,3 +94,4 @@ footer .fn{font:400 34px var(--fd);color:var(--tx);margin-bottom:10px}
 @media(min-width:900px){footer{padding-bottom:60px}}
 @media(max-width:640px){.sec{padding:72px 0}.hero .hin{padding-bottom:90px}.hero h1{font-size:clamp(40px,12.5vw,64px)}.btn{padding:14px 20px;font-size:12px;letter-spacing:.12em}.brand span{font-size:19px}.brand .lg{height:38px}.about .ph:before{inset:14px -8px -14px 8px}}
 @media(max-width:760px){.hero .bgwrap:after{background:linear-gradient(180deg,rgba(8,12,14,.55) 0%,rgba(8,12,14,.6) 40%,rgba(8,12,14,.86) 75%,rgba(11,17,19,1) 100%)}}
+.brand .lg.lt{background:transparent;padding:0}
