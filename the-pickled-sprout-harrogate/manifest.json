@@ -1,11 +1,11 @@
 {
  "name": "The Pickled Sprout (Demo)",
- "short_name": "The Pickled",
+ "short_name": "The Pickled ",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#14110f",
- "theme_color": "#14110f",
+ "background_color": "#0b1113",
+ "theme_color": "#0b1113",
  "icons": [
   {
    "src": "icon-192.png",
