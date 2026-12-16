@@ -1,5 +1,25 @@
 User-agent: *
 Allow: /
 Disallow: /dental-home-nicaragua-cine/
+Disallow: /roni-ritas-folkestone/
+Disallow: /mahaan-worthing/
+Disallow: /ibos-hitchin/
+Disallow: /kitchen-royale-crawley/
+Disallow: /zap-thai-cuisine-bury-st-edmunds/
+Disallow: /the-boathouse-ayr/
+Disallow: /olive-garden-great-yarmouth/
+Disallow: /the-watch-house-falmouth/
+Disallow: /romeos-llandudno/
+Disallow: /spice-den-lowestoft/
+Disallow: /the-pickled-sprout-harrogate/
+Disallow: /sam-mei-khraw-halifax/
+Disallow: /saffys-bistro-ayr/
+Disallow: /dough-and-oil-shrewsbury/
+Disallow: /yoku-sushi-eastbourne/
+Disallow: /arvelli-darlington/
+Disallow: /brea-stirling/
+Disallow: /portofino-hartlepool/
+Disallow: /281-restaurant-and-rooms-mansfield/
+Disallow: /sultan-of-lancaster/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
