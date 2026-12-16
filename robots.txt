@@ -22,4 +22,25 @@ Disallow: /portofino-hartlepool/
 Disallow: /281-restaurant-and-rooms-mansfield/
 Disallow: /sultan-of-lancaster/
 
+Disallow: /il-rustico-restaurant-dover/
+Disallow: /la-dolce-tavola-rugby/
+Disallow: /grappolos-huddersfield/
+Disallow: /peking-restaurant-bath/
+Disallow: /urquharts-inverness/
+Disallow: /mimis-thai-bistro-weston-super-mare/
+Disallow: /satay-pan-asian-restaurant-warrington/
+Disallow: /coconut-grove-chester/
+Disallow: /marina-vista-sunderland/
+Disallow: /the-rock-lodge-whitstable/
+Disallow: /the-old-boatyard-arbroath/
+Disallow: /yak-yeti-yak-bath/
+Disallow: /funki-griller-bournemouth/
+Disallow: /ruan-orchid-chester/
+Disallow: /giannis-ristoronte-pizzeria-penrith/
+Disallow: /portobello-tamworth/
+Disallow: /pacinos-chester/
+Disallow: /padrino-italian-restaurant-p-southend-on-sea/
+Disallow: /ocean-beach-southend-on-sea/
+Disallow: /jojos-whitstable/
+
 Sitemap: https://nexoagencyusa.com/sitemap.xml
