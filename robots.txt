@@ -42,5 +42,21 @@ Disallow: /pacinos-chester/
 Disallow: /padrino-italian-restaurant-p-southend-on-sea/
 Disallow: /ocean-beach-southend-on-sea/
 Disallow: /jojos-whitstable/
+Disallow: /mezbaan-tewkesbury/
+Disallow: /peppes-malvern/
+Disallow: /amici-ristorante-italiano-chippenham/
+Disallow: /nowka-71-lichfield/
+Disallow: /mammamia-bognor-regis/
+Disallow: /hoof-rye/
+Disallow: /the-grill-house-bexhill-on-sea/
+Disallow: /borgo-reigate/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
+Disallow: /mezbaan-tewkesbury/
+Disallow: /peppes-malvern/
+Disallow: /amici-ristorante-italiano-chippenham/
+Disallow: /nowka-71-lichfield/
+Disallow: /mammamia-bognor-regis/
+Disallow: /hoof-rye/
+Disallow: /the-grill-house-bexhill-on-sea/
+Disallow: /borgo-reigate/
