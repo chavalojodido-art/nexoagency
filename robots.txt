@@ -52,11 +52,3 @@ Disallow: /the-grill-house-bexhill-on-sea/
 Disallow: /borgo-reigate/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
-Disallow: /mezbaan-tewkesbury/
-Disallow: /peppes-malvern/
-Disallow: /amici-ristorante-italiano-chippenham/
-Disallow: /nowka-71-lichfield/
-Disallow: /mammamia-bognor-regis/
-Disallow: /hoof-rye/
-Disallow: /the-grill-house-bexhill-on-sea/
-Disallow: /borgo-reigate/
