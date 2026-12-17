@@ -58,5 +58,12 @@ Disallow: /four-friends-congleton/
 Disallow: /usta-barry/
 Disallow: /stalida-hexham/
 Disallow: /lal-churrasco-ulverston/
+Disallow: /kamthai-whitby/
+Disallow: /mon-plaisir-clevedon/
+Disallow: /della-casa-dursley/
+Disallow: /volare-southport/
+Disallow: /house-of-delight-maldon/
+Disallow: /taan-thai-restaurant-boston/
+Disallow: /the-red-mansfield/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
