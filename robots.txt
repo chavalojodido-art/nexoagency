@@ -71,5 +71,7 @@ Disallow: /le-raj-spice-kenilworth/
 Disallow: /indian-on-the-cliff-cromer/
 Disallow: /thomass-taverna-otley/
 Disallow: /lamplight-restaurant-ashbourne/
+Disallow: /titash-downham-market/
+Disallow: /steaks-of-the-lakes-keswick/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
