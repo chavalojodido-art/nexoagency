@@ -50,5 +50,13 @@ Disallow: /mammamia-bognor-regis/
 Disallow: /hoof-rye/
 Disallow: /the-grill-house-bexhill-on-sea/
 Disallow: /borgo-reigate/
+Disallow: /lartista-letchworth/
+Disallow: /old-siam-hertford/
+Disallow: /doci-visi-brentwood/
+Disallow: /azeems-restaurant-keighley/
+Disallow: /four-friends-congleton/
+Disallow: /usta-barry/
+Disallow: /stalida-hexham/
+Disallow: /lal-churrasco-ulverston/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
