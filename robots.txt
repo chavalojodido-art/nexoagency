@@ -68,5 +68,8 @@ Disallow: /the-red-mansfield/
 Disallow: /east-garden-swaffham/
 Disallow: /happy-palace-diss/
 Disallow: /le-raj-spice-kenilworth/
+Disallow: /indian-on-the-cliff-cromer/
+Disallow: /thomass-taverna-otley/
+Disallow: /lamplight-restaurant-ashbourne/
 
 Sitemap: https://nexoagencyusa.com/sitemap.xml
