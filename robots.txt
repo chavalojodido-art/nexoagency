@@ -74,4 +74,10 @@ Disallow: /lamplight-restaurant-ashbourne/
 Disallow: /titash-downham-market/
 Disallow: /steaks-of-the-lakes-keswick/
 
+Disallow: /big-man-big-dogz-compton/
+Disallow: /glatt-house-passaic/
+Disallow: /great-oak-pizza-norwich/
+Disallow: /little-madfish-redwood-city/
+Disallow: /sammys-italian-bistro-burleson/
+
 Sitemap: https://nexoagencyusa.com/sitemap.xml
